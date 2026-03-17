@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+                box-sizing: border-box;
+    }
+    body{
+        background-color: #ccc;
+        margin: 0;
+    }
+    .CtrlNav{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 10px;
+    }
+    .Logo{
+        width: 100px;
+        height: 100px;
+    }
+    .CtrlLink{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+    a{
+        text-decoration: none;
+        font-size: large;
+        color: blue;
+    }
+    h4{
+        text-align: center;
+    }
+    p{
+        text-align: justify;
+    }
+    .CtrlPic{
+        display: flex;
+        justify-content: center;
+    }
+     .Photo{
+        width: 500px;
+        height: 500px;
+        border-radius: 500px;
+        border: 5px solid blue;
+     }
+     .btnGetIn{
+        display: flex;
+        justify-content: center;
+        padding-bottom: 20px;
+     }
+     button{
+        background-color: blue;
+        color: white;
+        font-size: larger;
+        font-weight: bold;
+        padding: 10px 48px;
+        border-radius: 12px;
+        border: 2px solid white;
+     }
+     .CtrlArrow{
+        display: flex;
+        justify-content: center;
+     } 
+      .Arrow{
+        width: 150px;
+        height: 150px;
+      }
+      .CtrlInfo{
+        display: flex;
+        justify-content: center;
+      }
+      .Info{
+        background-color: blue;
+        width: 100%;
+        text-align: center;
+        color: white;
+        font-size: x-larger;
+        font-weight: bold;
+        padding: 10px;
+      }
+      .txtRegister{
+        text-align: center;
+      }
+      .CtrlMyForm{
+        display: flex;
+        justify-content: center;
+      }
+      .CtrlForm{
+        background-color: white;
+        width: 1000px;
+        padding: 20px;
+        border-radius: 12px;
+      }
+      label,input,textarea,button{
+        display: block;
+      }
+      label{
+        font-size: larger;
+        padding-bottom: 5px;
+        padding-top: 5px;
+      }
+      input{
+        padding: 16px;
+        width: 100%;
+        border-radius: 12px;
+        border: 2px solid blue;
+        font-size: larger;
+      }
+      textarea{
+        width: 100%;
+        height: 100px;
+        margin-bottom: 10px;
+      }
+      .Ctrlbtn{
+        display: flex;
+        justify-content: center;
+      }
+      button{
+        padding: 12px 96px;
+        font-size: larger;
+        font-weight: bold;
+      }
+</style>
+<body>
+    <!--NavBar-->
+    <div class="CtrlNav">
+        <img src="NavLogo.png" alt="" class="Logo">
+        <h1>Welcom to my Website</h1>
+    </div>
+    <hr>
+    <!--Body-->
+    <div class="CtrlLink">
+        <a href="">Telegram</a>
+        <a href="">Facebook</a>
+        <a href="">Linkin</a>
+        <a href="">Whatsapp</a>
+    </div>
+    <div class="CtrlPara">
+        <h4>This is not my first, I've it a lot but not like this even it doesn't look  as beutiful, But it good to start!!!</h4>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Odit dignissimos, modi iure assumenda laborum iste fuga provident qui, tempore dicta libero ea laudantium. Tenetur qui ratione aliquam, officiis ab neque ipsam ipsa reprehenderit reiciendis commodi harum quia omnis, minus sequi eaque, esse excepturi necessitatibus ullam blanditiis beatae modi iusto quidem libero non. Vel eligendi cum nobis quaerat ducimus nam non deserunt illum laudantium alias totam ut exercitationem incidunt, nisi veritatis? Tempora pariatur corrupti tempore architecto ipsa at deleniti temporibus nulla rerum esse quam iste asperiores, dignissimos excepturi voluptatum soluta accusamus laudantium ea porro explicabo quisquam voluptates amet eligendi modi. Enim?</p>
+    </div>
+         <div class="btnGetIn">
+            <button>Get In</button>
+         </div>
+    <div class="CtrlPic">
+        <div class="PhotoContainer">
+            <img src="Rockly.jpg" alt="" class="Photo">
+        </div>
+    </div>
+    <div class="CtrlArrow">
+        <img src="DownArrow50.ico" alt="" class="Arrow">
+    </div>
+    <div class="CtrlInfo">
+        <h1 class="Info">19</h1>
+    </div>
+    <div class="CtrlArrow">
+        <img src="DownArrow50.ico" alt="" class="Arrow">
+    </div>
+    <div class="CtrlInfo">
+        <h1 class="Info">Reaksa</h1>
+    </div>
+    <h1 class="txtRegister">Register Form</h1>
+    <div  class="CtrlMyForm">
+        <div class="CtrlForm">
+            <label for="">Username</label>
+            <input type="text" placeholder="Please enter Username">
+            <label for="">Email Address</label>
+            <input type="email" placeholder="Please enter email">
+            <label for="">Phone Number</label>
+            <input type="number" placeholder="Please enter your phone number">
+            <label for="">Message Box</label>
+            <textarea name="" id="" placeholder="Message here....."></textarea>
+            <div class="Ctrlbtn">
+                <button type="submit">Submit</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
